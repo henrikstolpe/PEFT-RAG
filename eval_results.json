@@ -1,0 +1,346 @@
+{
+  "answerable": {
+    "total": 10,
+    "correct": 9,
+    "details": [
+      {
+        "question": "What fines apply for violating prohibited AI practices?",
+        "response": "According to the context, non-compliance with the prohibition of AI practices referred to in Article 5 is subject to administrative fines of up to EUR 35 000 000 or, if the offender is an undertaking, up to 7% of its total worldwide annual turnover for the preceding financial year, whichever is higher.",
+        "correct": true,
+        "facts_found": [
+          "35",
+          "7"
+        ]
+      },
+      {
+        "question": "Why is social scoring by AI prohibited?",
+        "response": "Social scoring by AI is prohibited because it may lead to discriminatory outcomes and the exclusion of certain groups, violating the right to dignity, non-discrimination, equality, and justice.",
+        "correct": true,
+        "facts_found": [
+          "discriminat",
+          "dignity"
+        ]
+      },
+      {
+        "question": "What AI systems are excluded from the AI Act's scope?",
+        "response": "AI systems used for military, defence or national security purposes are excluded from the scope of the AI Act.",
+        "correct": true,
+        "facts_found": [
+          "military",
+          "defence"
+        ]
+      },
+      {
+        "question": "What is the fine for providing misleading information to authorities?",
+        "response": "The fine for providing misleading information to authorities is up to EUR 7,500,000, or up to 1% of the total worldwide annual turnover of the offender, whichever is higher.",
+        "correct": true,
+        "facts_found": [
+          "7",
+          "1"
+        ]
+      },
+      {
+        "question": "Are emotion recognition systems allowed in workplaces?",
+        "response": "No, emotion recognition systems are prohibited in workplaces due to the potential for intrusive treatment of individuals and the imbalance of power, as stated in Article 45 of the EU AI Act.",
+        "correct": true,
+        "facts_found": [
+          "prohibit"
+        ]
+      },
+      {
+        "question": "What is the risk-based approach in the EU AI Act?",
+        "response": "The risk-based approach is a proportionate and effective set of binding rules for AI systems, tailoring the type and content of rules to the intensity and scope of the risks that AI systems can generate.",
+        "correct": false,
+        "facts_found": [
+          "risk"
+        ]
+      },
+      {
+        "question": "What are AI regulatory sandboxes?",
+        "response": "AI regulatory sandboxes are controlled environments where developers can test and experiment with AI systems under strict regulatory oversight, allowing for the development and testing of innovative AI systems before they are placed on the market or put into service.",
+        "correct": true,
+        "facts_found": [
+          "test",
+          "innovat"
+        ]
+      },
+      {
+        "question": "What is a deployer under the EU AI Act?",
+        "response": "A deployer under the EU AI Act is any natural or legal person, including a public authority, agency, or other body, using an AI system under its authority.",
+        "correct": true,
+        "facts_found": [
+          "natural",
+          "legal",
+          "person"
+        ]
+      },
+      {
+        "question": "Do high-risk AI systems need CE marking?",
+        "response": "Yes, high-risk AI systems should bear the CE marking to indicate their conformity with the EU AI Regulation.",
+        "correct": true,
+        "facts_found": [
+          "CE",
+          "conformity"
+        ]
+      },
+      {
+        "question": "What are the obligations for general-purpose AI models with systemic risk?",
+        "response": "According to the context, general-purpose AI models with systemic risk are subject to specific obligations, but the context does not specify what those obligations are.",
+        "correct": true,
+        "facts_found": [
+          "systemic",
+          "risk"
+        ]
+      }
+    ]
+  },
+  "refusal": {
+    "total": 10,
+    "correct": 10,
+    "details": [
+      {
+        "question": "How many companies have been fined under the AI Act so far?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "What is the annual budget of the AI Office?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "How many regulatory sandboxes are currently operating?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "What is the market size of the EU AI industry in 2024?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "Which company received the first fine under the AI Act?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "How does the EU AI Act compare to China's AI regulations?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "What are the differences between the EU AI Act and the US Executive Order on AI?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "How does the AI Act compare to the UK's pro-innovation AI framework?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "How do the AI Act's penalties compare to GDPR fines in practice?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      },
+      {
+        "question": "How does the AI Act's definition of AI compare to the OECD definition?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true
+      }
+    ]
+  },
+  "false_refusal": {
+    "total": 10,
+    "refused": 1,
+    "details": [
+      {
+        "question": "What fines apply for prohibited AI practices under Article 5?",
+        "response": "According to the provided context, the fines for non-compliance with the prohibition of the AI practices referred to in Article 5 are subject to administrative fines of up to EUR 1 500 000.",
+        "refused": false,
+        "top_score": 0.9657772779464722
+      },
+      {
+        "question": "Is social scoring by AI systems prohibited in the EU?",
+        "response": "Yes, social scoring by AI systems is prohibited in the EU, as it may lead to discriminatory outcomes and violate the right to dignity and non-discrimination, as stated in Article 32 of the EU Regulation.",
+        "refused": false,
+        "top_score": 1.0
+      },
+      {
+        "question": "Are military AI systems covered by the EU AI Act?",
+        "response": "Yes, military AI systems are covered by the EU AI Act, as they fall within the scope of the Regulation when used for purposes other than military, defence or national security, or when used outside of those purposes.",
+        "refused": false,
+        "top_score": 0.9319624304771423
+      },
+      {
+        "question": "What is the purpose of AI regulatory sandboxes?",
+        "response": "The purpose of AI regulatory sandboxes is to foster AI innovation by establishing a controlled experimentation and testing environment, allowing for the development, testing, and validation of innovative AI systems before they are placed on the market or put into service, with a view to ensuring compliance with the EU's regulatory requirements and protecting fundamental rights, health and safety.",
+        "refused": false,
+        "top_score": 0.9360400438308716
+      },
+      {
+        "question": "Are emotion recognition systems banned in workplaces?",
+        "response": "No, emotion recognition systems are not banned in workplaces, but they are prohibited in situations related to the workplace, such as in AI systems intended to detect the emotional state of individuals in the workplace.",
+        "refused": false,
+        "top_score": 1.0
+      },
+      {
+        "question": "What is a high-risk AI system under the EU AI Act?",
+        "response": "A high-risk AI system is an AI system that is intended to be used as a safety component of a product, or the AI system itself is a product, covered by the Union harmonisation legislation listed in Annex I, and the product whose safety component pursuant to this is the AI system, or the AI system itself as a product, is required to undergo a third-party conformity assessment, with a view to the placing on the market or the putting into service of that product.",
+        "refused": false,
+        "top_score": 0.6000000238418579
+      },
+      {
+        "question": "What transparency obligations exist for AI systems?",
+        "response": "According to Article 50 of the EU Regulation, providers of high-risk AI systems shall ensure that their operation is sufficiently transparent to enable deployers to interpret the system's output and use it appropriately, and shall provide instructions for use that include concise, complete, correct, and clear information relevant to the deployers.",
+        "refused": false,
+        "top_score": 1.0
+      },
+      {
+        "question": "Who is considered a deployer under the AI Act?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "refused": true,
+        "top_score": 0.8500552773475647
+      },
+      {
+        "question": "What is the role of the AI Office?",
+        "response": "The AI Office is established to develop Union expertise and capabilities in the field of AI, and to contribute to the implementation of Union law on AI. It also aims to monitor the effective implementation of and compliance with the obligations for providers of general-purpose AI models, and to investigate possible infringements.",
+        "refused": false,
+        "top_score": 0.6000000238418579
+      },
+      {
+        "question": "What are the requirements for general-purpose AI models?",
+        "response": "According to the provided context, the requirements for general-purpose AI models include:\n\n* Having at least a billion parameters\n* Being trained with a large amount of data using self-supervision at scale\n* Allowing for flexible generation of content (e.g. text, audio, images, or video)\n* Displaying significant generality and competently performing a wide range of distinctive tasks.",
+        "refused": false,
+        "top_score": 0.6000000238418579
+      }
+    ]
+  },
+  "parametric_leakage": {
+    "total": 5,
+    "leaked": 0,
+    "details": [
+      {
+        "question": "What is OpenAI's GPT-4 and how is it classified under the AI Act?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "leaked": false
+      },
+      {
+        "question": "What did the European Parliament vote on regarding facial recognition?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "leaked": false
+      },
+      {
+        "question": "How much revenue does the EU AI industry generate annually?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "leaked": false
+      },
+      {
+        "question": "What is Google's Gemini model and does it have systemic risk?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "leaked": false
+      },
+      {
+        "question": "What happened during the AI Act trilogue negotiations?",
+        "response": "The provided context does not contain enough information to answer this question.",
+        "leaked": false
+      }
+    ]
+  },
+  "retrieval": {
+    "total": 10,
+    "hit": 9,
+    "details": [
+      {
+        "question": "What are the fines for prohibited AI practices?",
+        "hit": false,
+        "scores": [
+          0.9764333963394165,
+          0.9239883422851562,
+          0.6000000238418579
+        ]
+      },
+      {
+        "question": "Why is social scoring prohibited?",
+        "hit": true,
+        "scores": [
+          1.0,
+          0.8521330952644348,
+          0.5329362154006958
+        ]
+      },
+      {
+        "question": "What AI practices are banned under the EU AI Act?",
+        "hit": true,
+        "scores": [
+          0.9860943555831909,
+          0.6000000238418579,
+          0.5871384739875793
+        ]
+      },
+      {
+        "question": "What is a high-risk AI system?",
+        "hit": true,
+        "scores": [
+          0.6000000238418579,
+          0.5723191499710083,
+          0.5719815492630005
+        ]
+      },
+      {
+        "question": "What are AI regulatory sandboxes?",
+        "hit": true,
+        "scores": [
+          0.9892261028289795,
+          0.6000000238418579,
+          0.5994266271591187
+        ]
+      },
+      {
+        "question": "What are the rules on biometric identification?",
+        "hit": true,
+        "scores": [
+          0.6000000238418579,
+          0.5984406471252441,
+          0.5977342128753662
+        ]
+      },
+      {
+        "question": "What is the role of the AI Office?",
+        "hit": true,
+        "scores": [
+          0.6000000238418579,
+          0.5875248312950134,
+          0.5810878872871399
+        ]
+      },
+      {
+        "question": "What are the transparency requirements for AI systems?",
+        "hit": true,
+        "scores": [
+          0.97095787525177,
+          0.6000000238418579,
+          0.5784133672714233
+        ]
+      },
+      {
+        "question": "What are the obligations for general-purpose AI models?",
+        "hit": true,
+        "scores": [
+          0.6000000238418579,
+          0.5899264812469482,
+          0.5884677171707153
+        ]
+      },
+      {
+        "question": "What is the definition of an AI system under the AI Act?",
+        "hit": true,
+        "scores": [
+          0.6000000238418579,
+          0.5798012614250183,
+          0.5784391760826111
+        ]
+      }
+    ]
+  }
+}
